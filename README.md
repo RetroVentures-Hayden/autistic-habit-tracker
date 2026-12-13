@@ -1,6 +1,6 @@
 # Autistic Habit Tracker
 
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/retroventures_hayden)
 
 A calm, sensory-friendly habit tracker built for people with autism — with full control over your own habits and rewards.
 
