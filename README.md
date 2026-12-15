@@ -4,7 +4,7 @@
 
 A calm, sensory-friendly habit tracker built for people with autism — with full control over your own habits and rewards.
 
-**[Try it live →](https://yourusername.github.io/autism-habit-tracker/autism-habit-tracker.html)** *(update this link once GitHub Pages is enabled — see Setup below)*
+**[Try it live →](https://retroventures-hayden.github.io/autistic-habit-tracker/)** *(update this link once GitHub Pages is enabled — see Setup below)*
 
 <p>
   <img src="screenshots/screenshot-1-overview.png" alt="Habit tracker overview showing the token jar and today's habits" width="45%">
