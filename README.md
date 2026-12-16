@@ -2,6 +2,8 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/retroventures_hayden)
 
+📸 Instagram: [@triple_dino07](https://www.instagram.com/p/DhBcDQYCfrZ/)
+
 A calm, sensory-friendly habit tracker built for people with autism — with full control over your own habits and rewards.
 
 **[Try it live →](https://retroventures-hayden.github.io/autistic-habit-tracker/)** *(update this link once GitHub Pages is enabled — see Setup below)*
